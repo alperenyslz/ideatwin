@@ -20,17 +20,23 @@
 
 Requires **Python 3.8+** (standard library only; no packages to install).
 
-Copy `skills/ideatwin` into your agent's skills directory:
+**Claude Code** (plugin, one step on Claude Code 2.1.275 or later):
 
-- **Claude Code:**
-  ```bash
-  cp -r skills/ideatwin ~/.claude/skills/
-  ```
-- **Codex:**
-  ```bash
-  cp -r skills/ideatwin ~/.codex/skills/
-  ```
-- **Cursor, Gemini CLI, and other Agent Skills hosts:** copy `skills/ideatwin` into your agent's skills folder.
+```
+/plugin install ideatwin --marketplace alperenyslz/ideatwin
+```
+
+Or in two steps: `/plugin marketplace add alperenyslz/ideatwin`, then `/plugin install ideatwin@ideatwin`. Run `/reload-plugins` (or start a new session) and ask your agent, or call `/ideatwin:ideatwin`.
+
+**Codex, Cursor, Gemini CLI and other Agent Skills hosts** (or Claude Code without plugins): copy the skill folder.
+
+```bash
+git clone https://github.com/alperenyslz/ideatwin
+cp -r ideatwin/skills/ideatwin ~/.codex/skills/      # Codex
+cp -r ideatwin/skills/ideatwin ~/.claude/skills/     # Claude Code, manual install
+```
+
+For other hosts, copy `skills/ideatwin` into the agent's skills folder.
 
 ## Usage
 

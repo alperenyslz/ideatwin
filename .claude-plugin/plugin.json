@@ -1,0 +1,10 @@
+{
+  "name": "ideatwin",
+  "version": "0.1.0",
+  "description": "Check whether a software idea already exists: closest twin feature by feature and a 0-100 originality score.",
+  "author": { "name": "alperenyslz" },
+  "homepage": "https://github.com/alperenyslz/ideatwin",
+  "repository": "https://github.com/alperenyslz/ideatwin",
+  "license": "MIT",
+  "keywords": ["idea-validation", "prior-art", "agent-skills"]
+}

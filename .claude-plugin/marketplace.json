@@ -1,0 +1,15 @@
+{
+  "name": "ideatwin",
+  "owner": {
+    "name": "alperenyslz"
+  },
+  "description": "ideatwin: check whether your software idea already exists before you build it.",
+  "plugins": [
+    {
+      "name": "ideatwin",
+      "source": "./",
+      "description": "Check whether a software idea already exists: closest twin feature by feature and a 0-100 originality score.",
+      "version": "0.1.0"
+    }
+  ]
+}
