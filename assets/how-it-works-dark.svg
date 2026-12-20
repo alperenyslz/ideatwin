@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-labelledby="flow-dark-title flow-dark-desc">
+  <title id="flow-dark-title">How ideatwin works</title>
+  <desc id="flow-dark-desc">Six steps from idea to 5 features, multi-source search, README evidence, feature matrix, and originality score with verdict.</desc>
+  <style>
+    .bg { fill: #171614; }
+    .frame { fill: none; stroke: #3D3932; stroke-width: 1.5; }
+    .shadow { fill: #453F36; }
+    .surface { fill: #22201C; }
+    .border-strong { stroke: #D6CEBC; stroke-width: 2; }
+    .ink { fill: #F5F1E6; }
+    .muted { fill: #BEB6A6; }
+    .num-bg { fill: #F5F1E6; }
+    .num-bg-final { fill: #38B2A0; }
+    .num-fg { fill: #171614; }
+    .icon { fill: none; stroke: #38B2A0; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .icon-accent { fill: none; stroke: #F06A43; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .conn { fill: none; stroke: #D6CEBC; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+    .conn-head { fill: #D6CEBC; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+  </style>
+
+  <!-- Canvas & print frame -->
+  <rect class="bg" x="0" y="0" width="1280" height="420" rx="18" />
+  <rect class="frame" x="8" y="8" width="1264" height="404" rx="14" />
+
+  <!-- Header -->
+  <text class="sans ink" x="48" y="50" font-size="26" font-weight="800" letter-spacing="-0.5">How ideatwin works</text>
+  <text class="sans muted" x="1232" y="50" font-size="16" font-weight="500" text-anchor="end">6 steps from raw idea to evidence-backed verdict</text>
+
+  <!-- Connectors Row 1 -->
+  <line class="conn" x1="416" y1="142" x2="447" y2="142" />
+  <polygon class="conn-head" points="445,135 458,142 445,149" />
+  <line class="conn" x1="830" y1="142" x2="861" y2="142" />
+  <polygon class="conn-head" points="859,135 872,142 859,149" />
+
+  <!-- Stepped S-connector from Card 3 bottom to Card 4 top -->
+  <path class="conn" d="M 1054 214 L 1054 224 Q 1054 232 1046 232 L 234 232 Q 226 232 226 240 L 226 244" />
+  <polygon class="conn-head" points="219,240 226,251 233,240" />
+
+  <!-- Connectors Row 2 -->
+  <line class="conn" x1="416" y1="318" x2="447" y2="318" />
+  <polygon class="conn-head" points="445,311 458,318 445,325" />
+  <line class="conn" x1="830" y1="318" x2="861" y2="318" />
+  <polygon class="conn-head" points="859,311 872,318 859,325" />
+
+  <!-- Card 1: Idea -->
+  <rect class="shadow" x="52" y="82" width="356" height="128" rx="14" />
+  <rect class="surface border-strong" x="48" y="78" width="356" height="128" rx="14" />
+  <rect class="num-bg" x="68" y="96" width="28" height="28" rx="7" />
+  <text class="mono num-fg" x="82" y="116" font-size="16" font-weight="700" text-anchor="middle">1</text>
+  <text class="sans ink" x="106" y="117" font-size="20" font-weight="700" letter-spacing="-0.3">Idea</text>
+  <g transform="translate(362, 99)" aria-hidden="true">
+    <path class="icon" d="M 11 2 A 6 6 0 0 0 7 12.5 C 7.7 13.2 8 14 8 15 L 14 15 C 14 14 14.3 13.2 15 12.5 A 6 6 0 0 0 11 2 Z" />
+    <path class="icon" d="M 8.5 18 L 13.5 18 M 9.5 20.5 L 12.5 20.5" />
+  </g>
+  <text class="sans muted" x="68" y="156" font-size="16" font-weight="500">Describe your software idea in</text>
+  <text class="sans muted" x="68" y="180" font-size="16" font-weight="500">any language — one line or more.</text>
+
+  <!-- Card 2: 5 features -->
+  <rect class="shadow" x="466" y="82" width="356" height="128" rx="14" />
+  <rect class="surface border-strong" x="462" y="78" width="356" height="128" rx="14" />
+  <rect class="num-bg" x="482" y="96" width="28" height="28" rx="7" />
+  <text class="mono num-fg" x="496" y="116" font-size="16" font-weight="700" text-anchor="middle">2</text>
+  <text class="sans ink" x="520" y="117" font-size="20" font-weight="700" letter-spacing="-0.3">5 features</text>
+  <g transform="translate(776, 99)" aria-hidden="true">
+    <path class="icon" d="M 8 5 L 19 5 M 8 11 L 19 11 M 8 17 L 19 17" />
+    <circle class="icon" cx="3.5" cy="5" r="1" />
+    <circle class="icon" cx="3.5" cy="11" r="1" />
+    <circle class="icon" cx="3.5" cy="17" r="1" />
+  </g>
+  <text class="sans muted" x="482" y="156" font-size="16" font-weight="500">Decompose the idea into 5 concrete,</text>
+  <text class="sans muted" x="482" y="180" font-size="16" font-weight="500">verifiable capabilities.</text>
+
+  <!-- Card 3: Search -->
+  <rect class="shadow" x="880" y="82" width="356" height="128" rx="14" />
+  <rect class="surface border-strong" x="876" y="78" width="356" height="128" rx="14" />
+  <rect class="num-bg" x="896" y="96" width="28" height="28" rx="7" />
+  <text class="mono num-fg" x="910" y="116" font-size="16" font-weight="700" text-anchor="middle">3</text>
+  <text class="sans ink" x="934" y="117" font-size="20" font-weight="700" letter-spacing="-0.3">Search</text>
+  <g transform="translate(1190, 99)" aria-hidden="true">
+    <circle class="icon" cx="9.5" cy="9.5" r="6.5" />
+    <path class="icon" d="M 14.5 14.5 L 19.5 19.5" />
+  </g>
+  <text class="sans muted" x="896" y="156" font-size="16" font-weight="500">GitHub · HN · npm · crates.io</text>
+  <text class="sans muted" x="896" y="180" font-size="16" font-weight="500">+ host agent web &amp; Reddit search.</text>
+
+  <!-- Card 4: Read READMEs -->
+  <rect class="shadow" x="52" y="258" width="356" height="128" rx="14" />
+  <rect class="surface border-strong" x="48" y="254" width="356" height="128" rx="14" />
+  <rect class="num-bg" x="68" y="272" width="28" height="28" rx="7" />
+  <text class="mono num-fg" x="82" y="292" font-size="16" font-weight="700" text-anchor="middle">4</text>
+  <text class="sans ink" x="106" y="293" font-size="20" font-weight="700" letter-spacing="-0.3">Read READMEs</text>
+  <g transform="translate(362, 275)" aria-hidden="true">
+    <path class="icon-accent" d="M 5 3 L 13 3 L 18 8 L 18 19 L 5 19 Z" />
+    <path class="icon-accent" d="M 13 3 L 13 8 L 18 8" />
+    <path class="icon-accent" d="M 8 12 L 15 12 M 8 15.5 L 13 15.5" />
+  </g>
+  <text class="sans muted" x="68" y="332" font-size="16" font-weight="500">Inspect top closest repos and cite</text>
+  <text class="sans muted" x="68" y="356" font-size="16" font-weight="500">README evidence for every ✓ or ◐.</text>
+
+  <!-- Card 5: Feature matrix -->
+  <rect class="shadow" x="466" y="258" width="356" height="128" rx="14" />
+  <rect class="surface border-strong" x="462" y="254" width="356" height="128" rx="14" />
+  <rect class="num-bg" x="482" y="272" width="28" height="28" rx="7" />
+  <text class="mono num-fg" x="496" y="292" font-size="16" font-weight="700" text-anchor="middle">5</text>
+  <text class="sans ink" x="520" y="293" font-size="20" font-weight="700" letter-spacing="-0.3">Feature matrix</text>
+  <g transform="translate(776, 275)" aria-hidden="true">
+    <rect class="icon" x="3" y="3" width="16" height="16" rx="2.5" />
+    <path class="icon" d="M 3 9 L 19 9 M 3 14 L 19 14 M 9 9 L 9 19" />
+  </g>
+  <text class="sans muted" x="482" y="332" font-size="16" font-weight="500">Compare closest twins feature by</text>
+  <text class="sans muted" x="482" y="356" font-size="16" font-weight="500">feature: ✓, ◐ partial, ✕ missing.</text>
+
+  <!-- Card 6: Score 0-100 + verdict -->
+  <rect class="shadow" x="880" y="258" width="356" height="128" rx="14" />
+  <rect class="surface border-strong" x="876" y="254" width="356" height="128" rx="14" />
+  <rect class="num-bg-final" x="896" y="272" width="28" height="28" rx="7" />
+  <text class="mono num-fg" x="910" y="292" font-size="16" font-weight="700" text-anchor="middle">6</text>
+  <text class="sans ink" x="934" y="293" font-size="20" font-weight="700" letter-spacing="-0.3">Score 0–100 + verdict</text>
+  <g transform="translate(1190, 275)" aria-hidden="true">
+    <path class="icon" d="M 3 16 A 8 8 0 1 1 19 16" />
+    <path class="icon" d="M 11 14 L 15 9" />
+    <circle class="icon" cx="11" cy="14" r="1.5" />
+  </g>
+  <text class="sans muted" x="896" y="332" font-size="16" font-weight="500">Deterministic formula score, verdict,</text>
+  <text class="sans muted" x="896" y="356" font-size="16" font-weight="500">and separate demand signals.</text>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "idea": "Universal undo CLI for coding agents",
+  "features": ["pre-prompt snapshots", "bash side effects", "per-file rollback", "works with any agent", "one-command undo"],
+  "projects": [
+    {"name": "example/agent-rewind", "url": "https://github.com/example/agent-rewind", "stars": 640, "updated": "2026-12-02", "has": [true, false, true, "partial", true]},
+    {"name": "example/undo-shell", "url": "https://github.com/example/undo-shell", "stars": 35, "updated": "2025-08-14", "has": [false, true, false, true, true]},
+    {"name": "example/snapshot-kit", "url": "https://github.com/example/snapshot-kit", "stars": 4, "updated": "2026-11-20", "has": [true, false, false, false, false]}
+  ],
+  "similar_count": 14
+}

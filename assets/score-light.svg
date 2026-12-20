@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-labelledby="score-light-title score-light-desc">
+  <title id="score-light-title">Originality score: 100 points</title>
+  <desc id="score-light-desc">Stacked bar showing Closest match (50), Crowd (20), Leader strength (20), and Freshness (10). Demand signals are shown next to the score, never inside it.</desc>
+  <style>
+    .bg { fill: #F5F1E6; }
+    .frame { fill: none; stroke: #D6CEBC; stroke-width: 1.5; }
+    .shadow { fill: #171614; }
+    .surface { fill: #FFFDF8; }
+    .surface-alt { fill: #ECE6D8; }
+    .border-strong { stroke: #171614; stroke-width: 2; }
+    .border-soft { stroke: #D6CEBC; stroke-width: 1.5; }
+    .divider-strong { stroke: #171614; stroke-width: 2; }
+    .leader-line { fill: none; stroke: #4E4A42; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .ink { fill: #171614; }
+    .muted { fill: #4E4A42; }
+    .on-seg { fill: #FFFDF8; }
+    .seg-1 { fill: #C23F1D; }
+    .seg-2 { fill: #1D6F63; }
+    .seg-3 { fill: #9A5A08; }
+    .seg-4 { fill: #4E4A42; }
+    .info-stroke { fill: none; stroke: #1D6F63; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+  </style>
+  <defs>
+    <clipPath id="score-light-bar-clip">
+      <rect x="48" y="74" width="1184" height="74" rx="11" />
+    </clipPath>
+  </defs>
+
+  <!-- Canvas & print frame -->
+  <rect class="bg" x="0" y="0" width="1280" height="360" rx="18" />
+  <rect class="frame" x="8" y="8" width="1264" height="344" rx="14" />
+
+  <!-- Header -->
+  <text class="sans ink" x="48" y="50" font-size="26" font-weight="800" letter-spacing="-0.5">Originality score: 100 points</text>
+  <text class="mono muted" x="1232" y="50" font-size="16" font-weight="600" text-anchor="end">closest + crowd + leader + freshness</text>
+
+  <!-- Stacked bar (1184px = 592 + 237 + 237 + 118) -->
+  <rect class="shadow" x="52" y="78" width="1184" height="74" rx="12" />
+  <g clip-path="url(#score-light-bar-clip)">
+    <rect class="seg-1" x="48" y="74" width="592" height="74" />
+    <rect class="seg-2" x="640" y="74" width="237" height="74" />
+    <rect class="seg-3" x="877" y="74" width="237" height="74" />
+    <rect class="seg-4" x="1114" y="74" width="118" height="74" />
+
+    <!-- Segment dividers -->
+    <line class="divider-strong" x1="640" y1="74" x2="640" y2="148" />
+    <line class="divider-strong" x1="877" y1="74" x2="877" y2="148" />
+    <line class="divider-strong" x1="1114" y1="74" x2="1114" y2="148" />
+
+    <!-- Segment labels -->
+    <text class="sans on-seg" x="344" y="106" font-size="19" font-weight="700" text-anchor="middle">Closest match</text>
+    <text class="mono on-seg" x="344" y="130" font-size="16" font-weight="700" text-anchor="middle">50 pts</text>
+
+    <text class="sans on-seg" x="758.5" y="106" font-size="19" font-weight="700" text-anchor="middle">Crowd</text>
+    <text class="mono on-seg" x="758.5" y="130" font-size="16" font-weight="700" text-anchor="middle">20 pts</text>
+
+    <text class="sans on-seg" x="995.5" y="106" font-size="18" font-weight="700" text-anchor="middle">Leader strength</text>
+    <text class="mono on-seg" x="995.5" y="130" font-size="16" font-weight="700" text-anchor="middle">20 pts</text>
+
+    <text class="mono on-seg" x="1173" y="117" font-size="18" font-weight="700" text-anchor="middle">10 pts</text>
+  </g>
+  <rect class="border-strong" x="48" y="74" width="1184" height="74" rx="12" fill="none" />
+
+  <!-- Stepped leader lines (bar midpoints to card top centers) -->
+  <path class="leader-line" d="M 344 152 L 344 164 L 188.5 164 L 188.5 176" />
+  <path class="leader-line" d="M 758.5 152 L 758.5 164 L 489.5 164 L 489.5 176" />
+  <path class="leader-line" d="M 995.5 152 L 995.5 164 L 790.5 164 L 790.5 176" />
+  <path class="leader-line" d="M 1173 152 L 1173 164 L 1091.5 164 L 1091.5 176" />
+
+  <!-- Card 1: Closest match -->
+  <rect class="shadow" x="52" y="180" width="281" height="104" rx="12" />
+  <rect class="surface border-strong" x="48" y="176" width="281" height="104" rx="12" />
+  <rect class="seg-1" x="66" y="196" width="14" height="14" rx="4" />
+  <text class="sans ink" x="88" y="209" font-size="17" font-weight="700">Closest match</text>
+  <rect class="surface-alt border-soft" x="273" y="191" width="38" height="24" rx="6" />
+  <text class="mono ink" x="292" y="208" font-size="14" font-weight="700" text-anchor="middle">50</text>
+  <text class="sans muted" x="66" y="240" font-size="16" font-weight="500">Feature overlap of the</text>
+  <text class="sans muted" x="66" y="262" font-size="16" font-weight="500">nearest twin</text>
+
+  <!-- Card 2: Crowd -->
+  <rect class="shadow" x="353" y="180" width="281" height="104" rx="12" />
+  <rect class="surface border-strong" x="349" y="176" width="281" height="104" rx="12" />
+  <rect class="seg-2" x="367" y="196" width="14" height="14" rx="4" />
+  <text class="sans ink" x="389" y="209" font-size="17" font-weight="700">Crowd</text>
+  <rect class="surface-alt border-soft" x="574" y="191" width="38" height="24" rx="6" />
+  <text class="mono ink" x="593" y="208" font-size="14" font-weight="700" text-anchor="middle">20</text>
+  <text class="sans muted" x="367" y="240" font-size="16" font-weight="500">How many similar</text>
+  <text class="sans muted" x="367" y="262" font-size="16" font-weight="500">projects exist</text>
+
+  <!-- Card 3: Leader strength -->
+  <rect class="shadow" x="654" y="180" width="281" height="104" rx="12" />
+  <rect class="surface border-strong" x="650" y="176" width="281" height="104" rx="12" />
+  <rect class="seg-3" x="668" y="196" width="14" height="14" rx="4" />
+  <text class="sans ink" x="690" y="209" font-size="17" font-weight="700">Leader strength</text>
+  <rect class="surface-alt border-soft" x="875" y="191" width="38" height="24" rx="6" />
+  <text class="mono ink" x="894" y="208" font-size="14" font-weight="700" text-anchor="middle">20</text>
+  <text class="sans muted" x="668" y="240" font-size="16" font-weight="500">log(stars) × overlap × recency</text>
+  <text class="sans muted" x="668" y="262" font-size="16" font-weight="500">(updated within 90 days)</text>
+
+  <!-- Card 4: Freshness -->
+  <rect class="shadow" x="955" y="180" width="281" height="104" rx="12" />
+  <rect class="surface border-strong" x="951" y="176" width="281" height="104" rx="12" />
+  <rect class="seg-4" x="969" y="196" width="14" height="14" rx="4" />
+  <text class="sans ink" x="991" y="209" font-size="17" font-weight="700">Freshness</text>
+  <rect class="surface-alt border-soft" x="1176" y="191" width="38" height="24" rx="6" />
+  <text class="mono ink" x="1195" y="208" font-size="14" font-weight="700" text-anchor="middle">10</text>
+  <text class="sans muted" x="969" y="240" font-size="16" font-weight="500">Share of abandoned</text>
+  <text class="sans muted" x="969" y="262" font-size="16" font-weight="500">projects (&gt; 365 days)</text>
+
+  <!-- Bottom sub-caption callout -->
+  <rect class="surface-alt border-soft" x="48" y="298" width="1184" height="42" rx="10" />
+  <g transform="translate(64, 309)" aria-hidden="true">
+    <circle class="info-stroke" cx="10" cy="10" r="8.5" />
+    <path class="info-stroke" d="M 10 9.5 L 10 14" />
+    <circle class="ink" cx="10" cy="6.5" r="1" />
+  </g>
+  <text class="sans ink" x="94" y="325" font-size="16" font-weight="600">Demand signals (HN, Reddit, Stack Overflow, GitHub trend) are shown next to the score, never inside it.</text>
+</svg>

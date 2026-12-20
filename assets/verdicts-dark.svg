@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 300" width="1280" height="300" role="img" aria-labelledby="verdicts-dark-title verdicts-dark-desc">
+  <title id="verdicts-dark-title">Verdicts — First matching rule wins</title>
+  <desc id="verdicts-dark-desc">Four verdict cards evaluated in order: ALREADY_EXISTS, CROWDED, SIMILAR_NO_WINNER, and OPEN_SPACE.</desc>
+  <style>
+    .bg { fill: #171614; }
+    .frame { fill: none; stroke: #3D3932; stroke-width: 1.5; }
+    .shadow { fill: #453F36; }
+    .surface { fill: #22201C; }
+    .surface-alt { fill: #2D2A24; }
+    .border-strong { stroke: #D6CEBC; stroke-width: 2; }
+    .divider { stroke: #3D3932; stroke-width: 1.5; }
+    .divider-strong { stroke: #D6CEBC; stroke-width: 1.5; }
+    .ink { fill: #F5F1E6; }
+    .muted { fill: #BEB6A6; }
+    .miss-bg { fill: #3E1D17; }
+    .miss-fg { fill: #FF8D76; }
+    .miss-stroke { fill: none; stroke: #FF8D76; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .crowd-stroke { fill: none; stroke: #F5F1E6; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .partial-bg { fill: #3A2B12; }
+    .partial-fg { fill: #F5C156; }
+    .partial-stroke { fill: none; stroke: #F5C156; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .ok-bg { fill: #153832; }
+    .ok-fg { fill: #6CE0CC; }
+    .ok-stroke { fill: none; stroke: #6CE0CC; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .prio-bg { fill: #22201C; stroke: #D6CEBC; stroke-width: 1.5; }
+    .arrow { fill: none; stroke: #D6CEBC; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .arrow-head { fill: #D6CEBC; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+  </style>
+  <defs>
+    <clipPath id="vd-c1"><rect x="50" y="66" width="274" height="208" rx="13" /></clipPath>
+    <clipPath id="vd-c2"><rect x="352" y="66" width="274" height="208" rx="13" /></clipPath>
+    <clipPath id="vd-c3"><rect x="654" y="66" width="274" height="208" rx="13" /></clipPath>
+    <clipPath id="vd-c4"><rect x="956" y="66" width="274" height="208" rx="13" /></clipPath>
+  </defs>
+
+  <!-- Canvas & print frame -->
+  <rect class="bg" x="0" y="0" width="1280" height="300" rx="18" />
+  <rect class="frame" x="8" y="8" width="1264" height="284" rx="14" />
+
+  <!-- Header -->
+  <text class="sans ink" x="50" y="45" font-size="24" font-weight="800" letter-spacing="-0.4">Verdicts</text>
+  <rect class="surface border-strong" x="160" y="20" width="212" height="32" rx="8" />
+  <text class="sans ink" x="266" y="42" font-size="16" font-weight="600" text-anchor="middle">First matching rule wins</text>
+  <text class="sans muted" x="1230" y="45" font-size="16" font-weight="500" text-anchor="end">Evaluated in order: 1 → 2 → 3 → 4</text>
+
+  <!-- Between-card arrows -->
+  <line class="arrow" x1="330" y1="170" x2="342" y2="170" />
+  <polygon class="arrow-head" points="340,164 349,170 340,176" />
+  <line class="arrow" x1="632" y1="170" x2="644" y2="170" />
+  <polygon class="arrow-head" points="642,164 651,170 642,176" />
+  <line class="arrow" x1="934" y1="170" x2="946" y2="170" />
+  <polygon class="arrow-head" points="944,164 953,170 944,176" />
+
+  <!-- Card 1: ALREADY_EXISTS -->
+  <rect class="shadow" x="54" y="70" width="274" height="208" rx="14" />
+  <g clip-path="url(#vd-c1)">
+    <rect class="surface" x="50" y="66" width="274" height="208" />
+    <rect class="miss-bg" x="50" y="66" width="274" height="48" />
+    <line class="divider-strong" x1="50" y1="114" x2="324" y2="114" />
+    <g transform="translate(64, 80)" aria-hidden="true">
+      <circle class="miss-stroke" cx="10" cy="10" r="8" />
+      <path class="miss-stroke" d="M 7 7 L 13 13 M 13 7 L 7 13" />
+    </g>
+    <text class="mono miss-fg" x="90" y="96" font-size="14.5" font-weight="700">ALREADY_EXISTS</text>
+    <rect class="prio-bg" x="278" y="78" width="32" height="24" rx="6" />
+    <text class="mono ink" x="294" y="95" font-size="13" font-weight="700" text-anchor="middle">#1</text>
+    <text class="sans ink" x="68" y="156" font-size="17" font-weight="700">Already exists:</text>
+    <text class="sans ink" x="68" y="180" font-size="17" font-weight="700">use it or contribute</text>
+    <rect class="surface-alt" x="50" y="216" width="274" height="58" />
+    <line class="divider" x1="50" y1="216" x2="324" y2="216" />
+    <text class="mono ink" x="187" y="251" font-size="16" font-weight="700" text-anchor="middle">overlap ≥ 0.8</text>
+  </g>
+  <rect class="border-strong" x="50" y="66" width="274" height="208" rx="14" fill="none" />
+
+  <!-- Card 2: CROWDED -->
+  <rect class="shadow" x="356" y="70" width="274" height="208" rx="14" />
+  <g clip-path="url(#vd-c2)">
+    <rect class="surface" x="352" y="66" width="274" height="208" />
+    <rect class="surface-alt" x="352" y="66" width="274" height="48" />
+    <line class="divider-strong" x1="352" y1="114" x2="626" y2="114" />
+    <g transform="translate(366, 80)" aria-hidden="true">
+      <path class="crowd-stroke" d="M 10 3 L 18 7 L 10 11 L 2 7 Z" />
+      <path class="crowd-stroke" d="M 2 11 L 10 15 L 18 11" />
+      <path class="crowd-stroke" d="M 2 15 L 10 19 L 18 15" />
+    </g>
+    <text class="mono ink" x="392" y="96" font-size="14.5" font-weight="700">CROWDED</text>
+    <rect class="prio-bg" x="580" y="78" width="32" height="24" rx="6" />
+    <text class="mono ink" x="596" y="95" font-size="13" font-weight="700" text-anchor="middle">#2</text>
+    <text class="sans ink" x="370" y="156" font-size="17" font-weight="700">Crowded:</text>
+    <text class="sans ink" x="370" y="180" font-size="17" font-weight="700">walk away</text>
+    <rect class="surface-alt" x="352" y="216" width="274" height="58" />
+    <line class="divider" x1="352" y1="216" x2="626" y2="216" />
+    <text class="mono ink" x="489" y="241" font-size="15" font-weight="700" text-anchor="middle">≥ 50 similar + a leader</text>
+    <text class="mono ink" x="489" y="263" font-size="15" font-weight="700" text-anchor="middle">≥1000★, ≥0.5 match, &lt;90d</text>
+  </g>
+  <rect class="border-strong" x="352" y="66" width="274" height="208" rx="14" fill="none" />
+
+  <!-- Card 3: SIMILAR_NO_WINNER -->
+  <rect class="shadow" x="658" y="70" width="274" height="208" rx="14" />
+  <g clip-path="url(#vd-c3)">
+    <rect class="surface" x="654" y="66" width="274" height="208" />
+    <rect class="partial-bg" x="654" y="66" width="274" height="48" />
+    <line class="divider-strong" x1="654" y1="114" x2="928" y2="114" />
+    <g transform="translate(668, 80)" aria-hidden="true">
+      <circle class="partial-stroke" cx="10" cy="10" r="8" />
+      <path class="partial-stroke" d="M 7.5 12.5 L 12.5 7.5 M 9 7.5 L 12.5 7.5 L 12.5 11" />
+    </g>
+    <text class="mono partial-fg" x="692" y="96" font-size="14.5" font-weight="700">SIMILAR_NO_WINNER</text>
+    <rect class="prio-bg" x="882" y="78" width="32" height="24" rx="6" />
+    <text class="mono ink" x="898" y="95" font-size="13" font-weight="700" text-anchor="middle">#3</text>
+    <text class="sans ink" x="672" y="156" font-size="17" font-weight="700">Similar exists, no winner:</text>
+    <text class="sans ink" x="672" y="180" font-size="17" font-weight="700">build a better one</text>
+    <rect class="surface-alt" x="654" y="216" width="274" height="58" />
+    <line class="divider" x1="654" y1="216" x2="928" y2="216" />
+    <text class="mono ink" x="791" y="251" font-size="16" font-weight="700" text-anchor="middle">overlap ≥ 0.4</text>
+  </g>
+  <rect class="border-strong" x="654" y="66" width="274" height="208" rx="14" fill="none" />
+
+  <!-- Card 4: OPEN_SPACE -->
+  <rect class="shadow" x="960" y="70" width="274" height="208" rx="14" />
+  <g clip-path="url(#vd-c4)">
+    <rect class="surface" x="956" y="66" width="274" height="208" />
+    <rect class="ok-bg" x="956" y="66" width="274" height="48" />
+    <line class="divider-strong" x1="956" y1="114" x2="1230" y2="114" />
+    <g transform="translate(970, 80)" aria-hidden="true">
+      <circle class="ok-stroke" cx="10" cy="10" r="8" />
+      <path class="ok-stroke" d="M 6.5 10.2 L 9 12.7 L 13.8 7.5" />
+    </g>
+    <text class="mono ok-fg" x="996" y="96" font-size="14.5" font-weight="700">OPEN_SPACE</text>
+    <rect class="prio-bg" x="1184" y="78" width="32" height="24" rx="6" />
+    <text class="mono ink" x="1200" y="95" font-size="13" font-weight="700" text-anchor="middle">#4</text>
+    <text class="sans ink" x="974" y="156" font-size="17" font-weight="700">Open space:</text>
+    <text class="sans ink" x="974" y="180" font-size="17" font-weight="700">validate demand</text>
+    <rect class="surface-alt" x="956" y="216" width="274" height="58" />
+    <line class="divider" x1="956" y1="216" x2="1230" y2="216" />
+    <text class="mono ink" x="1093" y="251" font-size="16" font-weight="700" text-anchor="middle">otherwise</text>
+  </g>
+  <rect class="border-strong" x="956" y="66" width="274" height="208" rx="14" fill="none" />
+</svg>
